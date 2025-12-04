@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskan's JEE Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Muskan's JEE Control Center ⚡</h1>
+    <p>Click a subject to view syllabus</p>
+
+    <div class="grid">
+        <div class="card" onclick="openPanel('chem')">Chemistry</div>
+        <div class="card" onclick="openPanel('phy')">Physics</div>
+        <div class="card" onclick="openPanel('math')">Maths</div>
+        <div class="card" onclick="openPanel('bio')">Biology</div>
+    </div>
+</div>
+
+<div class="panel" id="chem">
+    <div class="panel-box">
+        <span class="close" onclick="closePanel('chem')">×</span>
+        <h2>Chemistry Syllabus</h2>
+        <ul>
+            <li>Physical: Mole, Thermo, Equilibrium</li>
+            <li>Organic: GOC, Hydrocarbons</li>
+            <li>Inorganic: Periodic Table to Coordination</li>
+        </ul>
+        <img src="https://i.imgflip.com/7w3i0k.jpg" class="meme">
+    </div>
+</div>
+
+<div class="panel" id="phy">
+    <div class="panel-box">
+        <span class="close" onclick="closePanel('phy')">×</span>
+        <h2>Physics Syllabus</h2>
+        <ul>
+            <li>Kinematics, NLM</li>
+            <li>Gravitation, Rotation</li>
+            <li>Electricity + Magnetism</li>
+            <li>Modern Physics</li>
+        </ul>
+        <img src="https://i.imgflip.com/76sg89.jpg" class="meme">
+    </div>
+</div>
+
+<div class="panel" id="math">
+    <div class="panel-box">
+        <span class="close" onclick="closePanel('math')">×</span>
+        <h2>Maths Syllabus</h2>
+        <ul>
+            <li>Algebra + Trigonometry</li>
+            <li>Calculus</li>
+            <li>Probability + Stats</li>
+            <li>Coordinate Geometry</li>
+        </ul>
+        <img src="https://i.imgflip.com/3tx81k.jpg" class="meme">
+    </div>
+</div>
+
+<div class="panel" id="bio">
+    <div class="panel-box">
+        <span class="close" onclick="closePanel('bio')">×</span>
+        <h2>Biology Syllabus (NCERT)</h2>
+        <ul>
+            <li>Cell + Biomolecules</li>
+            <li>Human + Plant Physiology</li>
+            <li>Genetics + Evolution</li>
+            <li>Ecology</li>
+        </ul>
+        <img src="https://i.imgflip.com/7wx71w.jpg" class="meme">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
